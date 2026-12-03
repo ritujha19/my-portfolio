@@ -64,15 +64,6 @@ html {
 }
 
 
-li:hover {
-  color: #0d1117;
-  background-color: #e6edf3;
-  border-radius: 8px;
-  transition:
-    background-color 0.25s,
-    color 0.25s;
-}
-
 /* Smooth button hover */
 .btn {
   transition: all 0.3s ease;

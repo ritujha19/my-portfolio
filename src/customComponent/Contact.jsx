@@ -39,18 +39,34 @@ export function AuroraBackgroundDemo() {
 const Contact = () => {
   return (
     <>
-    <AuroraBackgroundDemo/>
-    <div className="flex flex-row gap-4 items-center justify-around py-40 dark:bg-neutral-900 dark:text-white bg-neutral-50 text-black" >
-        <div className="w-150 h-full text-left pl-20 text-3xl font-serif grid grid-cols-1 gap-4" data-aos="fade-right" data-aos-delay="100" >
-            <TextGenerateEffectDemo/>
-            <img src="/About-image.png" alt="developer" className="w-120 h-100 object-contain" data-aos="fade-right" data-aos-delay="150"/>
-        </div>
-        <div className="pr-30" data-aos="fade-left" data-aos-delay="100">
+      <AuroraBackgroundDemo />
+      <section className="bg-neutral-50 px-6 py-16 text-neutral-900 dark:bg-neutral-900 dark:text-white sm:px-8 sm:py-20">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          <div
+            className="grid min-w-0 grid-cols-1 gap-6 text-left font-serif text-2xl sm:text-3xl"
+            data-aos="fade-right"
+            data-aos-delay="100"
+          >
+            <TextGenerateEffectDemo />
+            <img
+              src="/contact-image.png"
+              alt="Illustration of a developer working at a computer"
+              className="mx-auto block h-auto max-h-112 w-full max-w-xs object-contain sm:max-w-sm lg:mx-0"
+              data-aos="fade-right"
+              data-aos-delay="150"
+            />
+          </div>
+          <div
+            className="mx-auto w-full max-w-xl"
+            data-aos="fade-left"
+            data-aos-delay="100"
+          >
             <MessageForm />
+          </div>
         </div>
-    </div>
+      </section>
     </>
-  )
-}
+  );
+};
 
-export default Contact
+export default Contact;
