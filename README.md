@@ -55,13 +55,15 @@ EMAIL=you@example.com
 PORT=5000
 ```
 
+The backend sends form submissions to `EMAIL`. `RESEND_API_KEY` must be a valid Resend API key. The default sender, `onboarding@resend.dev`, is for Resend testing and can only deliver to a verified recipient; to send to other recipients, verify a domain with Resend and use a sender address on that domain.
+
 Do not commit `.env` files or share API keys. Start the backend from the `backend` directory:
 
 ```bash
 npm run dev
 ```
 
-The frontend currently sends contact submissions to `http://localhost:5000/contact`. For a deployed site, update that URL in `src/customComponent/cards/MessaageForm.jsx` to the deployed backend endpoint.
+The frontend sends contact submissions to `http://localhost:5000/contact` by default. Set `VITE_API_URL` to your deployed backend base URL when deploying the frontend.
 
 ## Available scripts
 

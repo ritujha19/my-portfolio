@@ -18,20 +18,20 @@ const Header = ({ darkMode, toggleDarkMode }) => {
           ? "bg-white text-black"
           : "bg-black text-white"
         : darkMode
-          ? "hover:bg-white/15"
-          : "hover:bg-black/10"
+          ? "text-white/75 hover:bg-white/10 hover:text-white"
+          : "text-gray-700 hover:bg-black/5 hover:text-black"
     }`;
 
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 border-b px-3 py-2 backdrop-blur-xl transition-colors md:border-transparent md:bg-transparent md:px-4 md:py-3 md:shadow-none md:backdrop-blur-none ${
+        className={`fixed inset-x-0 top-0 z-50 border-b px-3 py-2 backdrop-blur-xl transition-colors md:inset-x-5 md:top-4 md:border-transparent md:bg-transparent md:px-0 md:py-0 md:shadow-none md:backdrop-blur-none ${
           darkMode
             ? "border-white/10 bg-neutral-950/45 text-white"
             : "border-neutral-200/70 bg-white/55 text-gray-900"
         }`}
       >
-        <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3">
+        <div className="relative mx-auto flex w-full max-w-7xl items-center justify-between gap-3 md:gap-6">
           <NavLink to="/" aria-label="Ritu Jha home" onClick={() => setMenuOpen(false)}>
             <img
               src="/RJ.png"
@@ -42,10 +42,10 @@ const Header = ({ darkMode, toggleDarkMode }) => {
 
           <nav
             aria-label="Main navigation"
-            className={`hidden items-center gap-1 rounded-full border text-base backdrop-blur-md shadow-lg md:flex lg:gap-2 lg:text-lg ${
+            className={`absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 rounded-full border px-1.5 py-1 text-sm shadow-xl md:flex lg:text-base ${
               darkMode
-                ? "border-gray-700 bg-black/30 text-white"
-                : "border-gray-300 bg-white/70 text-gray-800"
+                ? "border-white/20 bg-neutral-950/45 text-white backdrop-blur-xl"
+                : "border-neutral-200 bg-white text-neutral-900"
             }`}
           >
             {links.map(({ label, to }) => (
@@ -60,11 +60,7 @@ const Header = ({ darkMode, toggleDarkMode }) => {
               type="button"
               onClick={toggleDarkMode}
               aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
-              className={`inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors md:h-10 md:w-10 ${
-                darkMode
-                  ? "bg-white text-black hover:bg-gray-300"
-                  : "bg-black text-white hover:bg-gray-700"
-              }`}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-neutral-950/75 text-white shadow-xl backdrop-blur-xl transition-colors hover:bg-neutral-800 md:h-10 md:w-10"
             >
               {darkMode ? <IconSun size={18} /> : <IconMoon size={18} />}
             </button>

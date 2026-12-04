@@ -39,24 +39,28 @@ export function MessageForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     const cleanedData = {
-      name: formData.name.trimStart().toUpperCase(),
+      name: formData.name.trim(),
       email: formData.email.trim().toLowerCase(),
-      subject: formData.subject,
-      message: formData.message,
+      subject: formData.subject.trim(),
+      message: formData.message.trim(),
     };
-    console.log("Form submitted", cleanedData);
     try {
       setOpen(true);
       setLoading(true);
       setConfirmed(false);
       setError(false);
 
-      const response = await fetch("http://localhost:5000/contact", {
+      const apiBaseUrl = import.meta.env.VITE_API_URL || "http://localhost:5000";
+      const response = await fetch(`${apiBaseUrl.replace(/\/$/, "")}/contact`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(cleanedData),
       });
-      await response.json();
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Failed to send your message.");
+      }
 
       setLoading(false);
       setConfirmed(true);
@@ -67,7 +71,7 @@ export function MessageForm() {
         message: "",
       });
     } catch (error) {
-      console.error("Error submitting form:", error);
+      console.error("Error submitting contact form:", error);
       setLoading(false);
       setConfirmed(false);
       setError(true);

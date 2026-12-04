@@ -1,4 +1,5 @@
 import React from "react";
+import { IconMail } from "@tabler/icons-react";
 
 const contact = () => {
   return (
@@ -22,15 +23,16 @@ const contact = () => {
           </h2>
           <a
             href="mailto:ritu05491@gmail.com"
-            className={`card-link btn px-3 py-2 w-fit rounded-full transition duration-300 flex items-center gap-2 text-center font-sans bg-gray-400 text-white hover:bg-gray-300 hover:text-black `}
+            className="card-link btn inline-flex w-fit items-center gap-2 rounded-full bg-gray-400 px-4 py-2 text-center font-sans text-white transition duration-300 hover:bg-gray-300 hover:text-black"
           >
-            {" "}
             Mail Me
+            <IconMail className="h-5 w-5 md:hidden" aria-hidden="true" />
             <lord-icon
               src="https://cdn.lordicon.com/vpbspaec.json"
               trigger="hover"
               state="in-assembly"
               colors="primary:#121331,secondary:#848484"
+              class="hidden md:block"
               style={{ width: "40px", height: "40px" }}
             ></lord-icon>
           </a>

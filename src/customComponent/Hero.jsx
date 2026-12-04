@@ -47,24 +47,18 @@ export function BackgroundBeamsDemo() {
         id="Home"
         data-aos="fade-up"
       >
-        <p className="mt-20 text-xl sm:text-2xl">Hi, I'm</p>
+        <p className="mt-20 text-center text-xl sm:text-2xl">Hi, I'm</p>
         <TextHoverEffect text="RITU JHA" className="bold" />
-        <p className="px-2 pb-5 text-xl sm:text-2xl md:text-3xl" data-aos="fade-up">
+        <p className="px-2 pb-5 text-center text-xl sm:text-2xl md:text-3xl" data-aos="fade-up">
           Exploring Full-Stack Development |
         </p>
-        <p className="max-w-4xl px-3 pb-3 text-2xl font-mono text-gray-500 sm:text-3xl md:text-5xl" data-aos="fade-up">
+        <p className="mx-auto max-w-4xl px-3 pb-3 text-center text-2xl font-mono text-gray-500 sm:text-3xl md:text-5xl" data-aos="fade-up">
           building web applications and
         </p>
-        <p className="px-3 pt-3 text-xl italic font-mono sm:text-2xl md:text-3xl" data-aos="fade-up">
+        <p className="px-3 pt-3 text-center text-xl italic font-mono sm:text-2xl md:text-3xl" data-aos="fade-up">
           expanding into full stack development.
         </p>
-        <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Link
-            to="/Projects"
-            className="rounded-full bg-sky-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-sky-500 sm:text-base"
-          >
-            View my projects
-          </Link>
+        <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:hidden">
           <Link
             to="/Contact"
             className="rounded-full border border-neutral-500/60 px-6 py-3 text-sm font-semibold transition-colors hover:bg-white/10 sm:text-base"
