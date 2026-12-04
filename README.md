@@ -1,92 +1,162 @@
-# Ritu Jha — Portfolio
+# Ritu Jha — Personal Portfolio
 
-A responsive personal portfolio built with React, Vite, and Tailwind CSS. It includes pages for the home section, About, Projects, and Contact, with animated UI components and a contact form backed by an Express API.
+A responsive personal portfolio built with **React, Vite, and Tailwind CSS** to showcase my projects, technical skills, experience, and background as a web developer.
 
-## Features
+🌐 **Live Portfolio:** [View My Portfolio](https://my-portfolio-alpha-ten-75.vercel.app/)
 
-- Responsive portfolio pages with dark/light theme support
-- Project cards, skills, and contact information
-- Animated backgrounds and text effects
-- Contact form that sends messages through Resend
+## ✨ Features
 
-## Tech stack
+- Responsive design for desktop, tablet, and mobile devices.
+- Dark and light theme support.
+- Dedicated Home, About, Projects, and Contact sections.
+- Interactive project cards and technical skills showcase.
+- Animated backgrounds, text effects, and UI components.
+- Contact form integrated with an Express backend.
+- Email notifications powered by Resend.
 
-- React 19 and React Router
+## 🛠️ Tech Stack
+
+**Frontend**
+- React 19
+- JavaScript
+- React Router
 - Vite
 - Tailwind CSS 4
-- Motion and Aceternity UI-inspired components
-- Express and Resend for the contact-form API
+- Motion
+- Aceternity UI-inspired components
 
-## Requirements
+**Backend**
+- Node.js
+- Express.js
+- Resend API
 
-- Node.js and npm
-- A Resend API key and a verified recipient email address to send contact-form messages
+**Tools**
+- Git & GitHub
+- VS Code
+- Vercel
 
-## Getting started
+## 🚀 Getting Started
 
-Install the frontend dependencies from the project root:
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ritujha19/my-portfolio.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd portfolio
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the frontend development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Vite prints the local URL in the terminal (typically `http://localhost:5173`).
+Open the local URL provided by Vite, usually:
 
-## Contact form backend
+```text
+http://localhost:5173
+```
 
-The contact form uses a separate Express server. In a second terminal:
+## 📧 Contact Form Backend Setup
+
+The contact form uses a separate Express backend with Resend for sending messages.
+
+### 1. Navigate to the backend directory
 
 ```bash
 cd backend
+```
+
+### 2. Install backend dependencies
+
+```bash
 npm install
 ```
 
-Create `backend/.env` with your own Resend credentials:
+### 3. Configure environment variables
+
+Create a `.env` file inside the `backend` directory:
 
 ```env
 RESEND_API_KEY=your_resend_api_key
-EMAIL=you@example.com
+EMAIL=your_verified_email@example.com
 PORT=5000
 ```
 
-The backend sends form submissions to `EMAIL`. `RESEND_API_KEY` must be a valid Resend API key. The default sender, `onboarding@resend.dev`, is for Resend testing and can only deliver to a verified recipient; to send to other recipients, verify a domain with Resend and use a sender address on that domain.
+Replace the placeholder values with your own Resend credentials.
 
-Do not commit `.env` files or share API keys. Start the backend from the `backend` directory:
+### 4. Start the backend server
 
 ```bash
 npm run dev
 ```
 
-The frontend sends contact submissions to `http://localhost:5000/contact` by default. Set `VITE_API_URL` to your deployed backend base URL when deploying the frontend.
-
-## Available scripts
-
-Run these commands from the project root:
-
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Create the production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run ESLint |
-
-## Project structure
+The frontend currently sends contact form submissions to:
 
 ```text
-src/
-  components/       Reusable animated UI components
-  customComponent/  Portfolio pages and page-specific components
-  assets/           Imported assets, including the CV
-  App.jsx           App shell and page routes
-  index.css         Tailwind and global styles
-  main.jsx          React entry point
-backend/
-  index.js          Express contact-form API
-public/             Images and other static assets
+http://localhost:5000/contact
 ```
+
+For deployment, configure the frontend to use your deployed backend API endpoint.
+
+**Important:** Never commit your `.env` file or expose your API keys publicly.
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates the production build |
+| `npm run preview` | Previews the production build |
+| `npm run lint` | Runs ESLint |
+
+## 📁 Project Structure
+
+```text
+portfolio/
+├── src/
+│   ├── components/        # Reusable animated UI components
+│   ├── customComponent/   # Pages and custom components
+│   ├── assets/            # Images, CV, and other assets
+│   ├── App.jsx            # Application routes
+│   ├── index.css          # Global styles
+│   └── main.jsx           # Application entry point
+│
+├── backend/
+│   └── index.js           # Express contact form API
+│
+├── public/                # Static assets
+├── package.json
+└── README.md
+```
+
+## 🌐 Deployment
+
+The portfolio frontend is deployed on Vercel.
+
+**Live Website:** https://my-portfolio-alpha-ten-75.vercel.app/
+
+## 📬 Contact
+
+If you would like to connect, collaborate, or discuss a project, feel free to reach out through the contact form on my portfolio.
+
+---
+
+⭐ If you find my work interesting, feel free to explore my projects!
