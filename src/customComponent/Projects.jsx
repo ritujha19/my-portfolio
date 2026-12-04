@@ -16,12 +16,12 @@ export function AuroraBackgroundDemo() {
           duration: 0.8,
           ease: "easeInOut",
         }}
-        className="relative flex flex-col gap-4 items-center justify-center px-4"
+        className="relative flex flex-col items-center justify-center gap-4 px-4"
       >
-        <div className="w-full h-full text-3xl md:text-9xl mt-20 pb-6 dark:text-white text-center">
+        <div className="mt-12 h-full w-full pb-6 text-center text-4xl text-white dark:text-white sm:text-5xl md:mt-20 md:text-7xl lg:text-8xl">
           <div id="Projects">
             <h1 className="font-[Space Grotesk]"> MY WORKS</h1>
-            <p className="font-mono text-2xl pt-10">What I’ve done so far</p>
+            <p className="pt-6 font-mono text-lg sm:pt-8 sm:text-xl md:text-2xl">What I’ve done so far</p>
           </div>
         </div>
       </motion.div>
@@ -105,8 +105,8 @@ const Projects = () => {
         />
         
       </div>
-      <div className="bg-neutral-50 dark:bg-neutral-900 flex items-center justify-center gap-6 p-4">
-        <p> view more of my practice works by checking my github profile</p>
+      <div className="flex flex-col items-center justify-center gap-4 bg-neutral-50 p-4 text-center dark:bg-neutral-900 sm:flex-row sm:gap-6">
+        <p>View more of my practice works by checking my GitHub profile.</p>
         <button className="px-2 py-2 rounded-xl bg-black text-white font-bold hover:bg-gray-600 dark:bg-white dark:text-black dark:hover:bg-gray-300 ">
           <a href="https://github.com/ritujha19">github profile</a>
         </button>

@@ -15,53 +15,71 @@ export const HoverEffect = ({
   return (
     <div
       className={cn(
-        "flex flex-col md:flex-row lg:flex-row py-10 gap-10 px-25",
+        "flex w-full flex-col gap-5 px-4 py-8 sm:gap-8 sm:px-8 md:flex-row lg:px-12",
         className,
       )}
     >
-      {items.map((item: any, idx: number) => (
-        <a
-          href={item?.link}
-          key={item?.link}
-          className="relative group  block p-2 h-full w-fit"
-          onMouseEnter={() => setHoveredIndex(idx)}
-          onMouseLeave={() => setHoveredIndex(null)}
-        >
-          <AnimatePresence>
-            {hoveredIndex === idx && (
-              <motion.span
-                className="absolute inset-0 h-full w-full bg-neutral-200 dark:bg-slate-800/80 block  rounded-3xl"
-                style={{
-                  boxShadow:
-                    "0 0 0 1px #475569, 0 0 20px 4px rgba(71, 85, 105, 0.6)",
-                }}
-                layoutId="hoverBackground"
-                initial={{ opacity: 0 }}
-                animate={{
-                  opacity: 1,
-                  transition: { duration: 0.25 },
-                }}
-                exit={{
-                  opacity: 0,
-                  transition: { duration: 0.25, delay: 0.05 },
-                }}
-              />
-            )}
-          </AnimatePresence>
-          <Card>
-            <div>
+      {items.map((item: any, idx: number) => {
+        const card = (
+          <>
+            <AnimatePresence>
+              {hoveredIndex === idx && (
+                <motion.span
+                  className="absolute inset-0 block h-full w-full rounded-3xl bg-neutral-200 dark:bg-slate-800/80"
+                  style={{
+                    boxShadow:
+                      "0 0 0 1px #475569, 0 0 20px 4px rgba(71, 85, 105, 0.6)",
+                  }}
+                  layoutId="hoverBackground"
+                  initial={{ opacity: 0 }}
+                  animate={{
+                    opacity: 1,
+                    transition: { duration: 0.25 },
+                  }}
+                  exit={{
+                    opacity: 0,
+                    transition: { duration: 0.25, delay: 0.05 },
+                  }}
+                />
+              )}
+            </AnimatePresence>
+            <Card>
               {item.content ? (
-                <>{item.content}</>
+                item.content
               ) : (
                 <>
                   <CardTitle>{item.title}</CardTitle>
                   <CardDescription>{item.description}</CardDescription>
                 </>
               )}
-            </div>
-          </Card>
-        </a>
-      ))}
+            </Card>
+          </>
+        );
+        const className = "relative group block h-full w-full min-w-0 p-2";
+        const onMouseEnter = () => setHoveredIndex(idx);
+        const onMouseLeave = () => setHoveredIndex(null);
+
+        return item.content ? (
+          <div
+            key={item.link}
+            className={className}
+            onMouseEnter={onMouseEnter}
+            onMouseLeave={onMouseLeave}
+          >
+            {card}
+          </div>
+        ) : (
+          <a
+            key={item.link}
+            href={item.link}
+            className={className}
+            onMouseEnter={onMouseEnter}
+            onMouseLeave={onMouseLeave}
+          >
+            {card}
+          </a>
+        );
+      })}
     </div>
   );
 };

@@ -118,11 +118,11 @@ const Skills2 = [
 
   return (
     <>
-      <h2 className="text-6xl font-bold text-center mt-30 mb-10 font-mono" data-aos="zoom-in">Skills & Technologies</h2>
+      <h2 className="mt-20 mb-8 px-4 text-center font-mono text-3xl font-bold sm:mt-24 sm:mb-10 sm:text-4xl lg:text-6xl" data-aos="zoom-in">Skills & Technologies</h2>
       <p className="text-lg text-center text-gray-600 dark:text-gray-400 font-sans" data-aos="zoom-in" data-aos-delay="200">
         Tools and technologies I work with.
       </p>
-      <div className="h-80 rounded-md flex flex-col antialiased bg-neutral-200 dark:bg-neutral-900 dark:bg-grid-white/[0.05] items-center justify-center cursor-pointer">
+      <div className="flex min-h-64 w-full flex-col items-center justify-center overflow-hidden rounded-md bg-neutral-200 antialiased dark:bg-neutral-900 dark:bg-grid-white/[0.05]">
         <InfiniteMovingCards items={[...Skills1, ...Skills1]} direction="left" speed="slow" />
         <InfiniteMovingCards items={[...Skills2, ...Skills2]} direction="right" speed="slow" />
       </div>

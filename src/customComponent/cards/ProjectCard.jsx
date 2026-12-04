@@ -7,8 +7,8 @@ import {
 const ProjectCard = (props) => {
   return (
     <CardContainer
-      className="inter-var w-full max-w-6xl mx-auto"
-      containerClassName="w-full py-4"
+      className="inter-var mx-auto w-full max-w-6xl"
+      containerClassName="w-full px-3 py-4 sm:px-5 lg:px-8"
     >
       <CardBody
         className="flex flex-col md:flex-row items-start gap-6 md:gap-8
@@ -85,7 +85,7 @@ const ProjectCard = (props) => {
                   text-sm font-medium text-neutral-800
                   dark:text-white hover:bg-neutral-100
                   dark:hover:bg-neutral-900 transition-colors
-                  whitespace-nowrap"
+                  whitespace-normal sm:whitespace-nowrap"
                 >
                   Live Demo <span aria-hidden="true">↗</span>
                 </a>
@@ -121,7 +121,7 @@ const ProjectCard = (props) => {
                   rounded-lg bg-neutral-900 dark:bg-white
                   px-5 py-2.5 text-sm font-semibold
                   text-white dark:text-black
-                  hover:opacity-80 transition-opacity whitespace-nowrap"
+                  hover:opacity-80 transition-opacity whitespace-normal sm:whitespace-nowrap"
                 >
                   GitHub <span className="ml-2" aria-hidden="true">↗</span>
                 </a>

@@ -34,6 +34,8 @@ export const TextHoverEffect = ({
       height="100%"
       viewBox="0 0 450 140"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-label={text}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onMouseMove={(e) => setCursor({ x: e.clientX, y: e.clientY })}
@@ -93,8 +95,8 @@ export const TextHoverEffect = ({
         textAnchor="middle"
         dominantBaseline="middle"
         strokeWidth="1.2"
-        className="fill-transparent text-7xl font-bold stroke-neutral-300 dark:stroke-neutral-800"
-        style={{ opacity: hovered ? 1 : 0.3, fontFamily: "Space Grotesk" }}
+        className="fill-transparent text-7xl font-bold stroke-neutral-500 dark:stroke-neutral-400"
+        style={{ opacity: hovered ? 1 : 0.75, fontFamily: "Space Grotesk" }}
       >
         {text}
       </text>
@@ -105,7 +107,7 @@ export const TextHoverEffect = ({
         dominantBaseline="middle"
         strokeWidth="1.2"
         style={{ fontFamily: "Space Grotesk" }}
-        className="fill-transparent  text-7xl font-bold stroke-neutral-300 dark:stroke-neutral-800"
+        className="fill-transparent text-7xl font-bold stroke-neutral-300 dark:stroke-neutral-500"
         initial={{ strokeDashoffset: 1000, strokeDasharray: 1000 }}
         animate={{
           strokeDashoffset: 0,

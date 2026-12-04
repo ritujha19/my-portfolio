@@ -25,10 +25,10 @@ export function AuroraBackgroundDemo() {
         }}
         className="relative flex flex-col gap-4 items-center justify-center px-4"
       >
-        <div className="text-3xl md:text-9xl dark:text-white text-center">
+        <div className="text-center text-5xl dark:text-white sm:text-6xl md:text-8xl lg:text-9xl">
           Contact Me
         </div>
-        <div className="font-extralight text-base md:text-4xl font-mono dark:text-neutral-200 py-4 text-center">
+        <div className="py-4 text-center font-mono text-base font-extralight dark:text-neutral-200 sm:text-xl md:text-3xl lg:text-4xl">
           let's connect <br/><span className="text-gray-400 text-xl">and get in touch with me</span>
         </div>
       </motion.div>
