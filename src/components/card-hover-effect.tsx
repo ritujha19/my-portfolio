@@ -94,7 +94,7 @@ export const Card = ({
   return (
     <div
       className={cn(
-        "rounded-2xl h-full w-full overflow-hidden bg-white dark:bg-black border border-gray-200 dark:border-white/20 relative z-20",
+        "rounded-2xl h-fit w-full overflow-hidden bg-white dark:bg-black border border-gray-200 dark:border-white/20 relative z-20",
         className,
       )}
     >
