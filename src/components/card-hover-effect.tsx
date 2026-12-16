@@ -15,7 +15,7 @@ export const HoverEffect = ({
   return (
     <div
       className={cn(
-        "grid w-full grid-cols-1 gap-5 px-4 py-8 sm:gap-8 sm:px-8 md:grid-cols-[60fr_40fr] lg:px-12",
+        "grid w-full grid-cols-1 gap-5 px-4 py-8 sm:gap-8 sm:px-8 md:grid-cols-2 lg:px-12",
         className,
       )}
     >
