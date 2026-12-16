@@ -3,14 +3,14 @@ import { IconMail } from "@tabler/icons-react";
 
 const contact = () => {
   return (
-    <div className="flex h-fit flex-col gap-5 p-5 sm:gap-6">
-      <div className="flex w-fit items-center gap-1 rounded-2xl border border-gray-500 px-2 font-sans">
+    <div className="flex h-full flex-col justify-between p-5 sm:p-6">
+      <div className="flex w-fit items-center gap-1 self-start rounded-2xl border border-gray-500 px-2 font-sans">
         <strong className="pb-1 text-2xl text-green-700">&bull;</strong>
         <p className="text-xs">available for job opportunities</p>
       </div>
 
       <div className="flex flex-1 flex-col items-center justify-center gap-5 text-center">
-        <h2 className="card-title mb-2 text-2xl font-bold sm:text-3xl lg:text-4xl">
+        <h2 className="card-title mb-2 text-2xl font-bold sm:text-3xl">
           Let’s Create Digital
           <hr className="mt-2 text-gray-700" />
           <span className="font-mono text-xl text-gray-500 sm:text-2xl">

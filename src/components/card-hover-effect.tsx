@@ -15,7 +15,7 @@ export const HoverEffect = ({
   return (
     <div
       className={cn(
-        "flex w-full flex-col gap-5 px-4 py-8 sm:gap-8 sm:px-8 md:flex-row lg:px-12",
+        "grid w-full grid-cols-1 gap-5 px-4 py-8 sm:gap-8 sm:px-8 md:grid-cols-[38fr_62fr] lg:px-12",
         className,
       )}
     >
@@ -94,7 +94,7 @@ export const Card = ({
   return (
     <div
       className={cn(
-        "rounded-2xl h-fit w-full overflow-hidden bg-white dark:bg-black border border-gray-200 dark:border-white/20 relative z-20",
+        "relative z-20 h-full w-full overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/20 dark:bg-black",
         className,
       )}
     >
